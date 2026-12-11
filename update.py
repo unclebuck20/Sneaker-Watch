@@ -51,6 +51,7 @@ for s in cfg["slugs"]:
     rows.append({"slug": s, "name": i.get("title") or s.replace("-", " ").title(),
                  "img": (i.get("imageUrl") or "").split("?")[0], "retail": i.get("retailPrice"),
                  "asks": asks, "low": low, "last": last})
+os.makedirs("data", exist_ok=True)
 json.dump(history, open("data/history.json", "w"), indent=1)
 json.dump({"updated": today, "rows": rows}, open("data/latest.json", "w"), indent=1)
 
@@ -90,4 +91,5 @@ h3{{margin:0 0 4px;font-size:15px}}p{{margin:2px 0}}.low{{font-size:22px;font-we
 </style></head><body><main><h1>Sneaker watch</h1>
 <p class="mute">Lowest StockX ask in sizes {" / ".join(SIZES)} · {deals} at or below retail · updated {today}</p>
 <div class="grid">{"".join(row(r) for r in rows)}</div></main></body></html>""")
-print(f"{len(items)} items, {deals} deals")
+print(f"{len(items)} items, {sum(1 for r in rows if r['low'])} priced, {deals} deals")
+print("sample sizes:", [v.get("size") for v in (items[0].get("sizes") or [])][:20] if items else None)
