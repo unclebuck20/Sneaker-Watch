@@ -94,7 +94,7 @@ let open=null;
 function rows(){return DATA.rows.map(r=>{
   const av=S.sizes.filter(z=>r.sizes[z]?.ask).map(z=>[z,r.sizes[z].ask]);
   const lo=av.length?av.reduce((a,b)=>b[1]<a[1]?b:a):null;
-  const z=lo?.[0],p=lo?.[1],s=(z&&r.sizes[z])||{},ref=s.avg90||s.last||null;
+  const z=lo?.[0],p=lo?.[1],s=(z&&r.sizes[z])||{},ref0=s.avg90||s.last||null,ref=ref0&&p&&ref0>=p*0.5&&ref0<=p*2?ref0:null;
   const vsRet=p&&r.retail?(p-r.retail)/r.retail:null,vsMkt=p&&ref?(p-ref)/ref:null;
   const below=vsRet!=null&&vsRet<=0,underMkt=vsMkt!=null&&vsMkt<=-0.1;
   const drop=p&&r.prev&&p<r.prev?r.prev-p:0;
