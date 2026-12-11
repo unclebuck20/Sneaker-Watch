@@ -1,450 +1,990 @@
 {
  "updated": "2026-12-11",
+ "sizes": [
+  "11",
+  "11.5",
+  "12"
+ ],
  "rows": [
   {
    "slug": "new-balance-993-miusa-teddy-santis-interstellar",
    "name": "New Balance 993 MiUSA Teddy Santis Interstellar",
+   "brand": "New Balance",
    "img": "https://images.stockx.com/images/New-Balance-993-MiUSA-Teddy-Santis-Interstellar-Product.jpg",
    "retail": 220,
-   "asks": {
-    "11": 297,
-    "11.5": 239,
-    "12": 300
+   "sizes": {
+    "11": {
+     "ask": 297,
+     "last": 239,
+     "avg90": 0
+    },
+    "11.5": {
+     "ask": 239,
+     "last": 183,
+     "avg90": 0
+    },
+    "12": {
+     "ask": 300,
+     "last": 414,
+     "avg90": 0
+    }
    },
    "low": [
     "11.5",
     239
    ],
-   "last": null
+   "prev": null,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "low": 239
+    }
+   ]
   },
   {
    "slug": "new-balance-530-salehe-bembury-prosperity-be-the-prize",
    "name": "New Balance 530 Salehe Bembury Prosperity Be The Prize",
+   "brand": "New Balance",
    "img": "https://images.stockx.com/images/New-Balance-530-Salehe-Bembury-Prosperity-Be-The-Prize-Product.jpg",
    "retail": 150,
-   "asks": {
-    "11": 173,
-    "11.5": 85,
-    "12": 149
+   "sizes": {
+    "11": {
+     "ask": 173,
+     "last": 65,
+     "avg90": 65
+    },
+    "11.5": {
+     "ask": 85,
+     "last": 118,
+     "avg90": 109
+    },
+    "12": {
+     "ask": 149,
+     "last": 90,
+     "avg90": 90
+    }
    },
    "low": [
     "11.5",
     85
    ],
-   "last": null
+   "prev": null,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "low": 85
+    }
+   ]
   },
   {
    "slug": "new-balance-993-kith-navy",
    "name": "New Balance 993 Kith Navy (Standard Width)",
+   "brand": "New Balance",
    "img": "https://images.stockx.com/images/New-Balance-993-Kith-Navy-Product.jpg",
    "retail": 155,
-   "asks": {
-    "11": 150,
-    "11.5": 195,
-    "12": 140
+   "sizes": {
+    "11": {
+     "ask": 150,
+     "last": 145,
+     "avg90": 160
+    },
+    "11.5": {
+     "ask": 195,
+     "last": 150,
+     "avg90": 170
+    },
+    "12": {
+     "ask": 140,
+     "last": 131,
+     "avg90": 123
+    }
    },
    "low": [
     "12",
     140
    ],
-   "last": null
+   "prev": null,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "low": 140
+    }
+   ]
   },
   {
    "slug": "new-balance-993-miusa-teddy-santis-olive-leaf-maize",
    "name": "New Balance 993 MiUSA Teddy Santis Olive Leaf Maize",
+   "brand": "New Balance",
    "img": "https://images.stockx.com/images/New-Balance-993-MiUSA-Teddy-Santis-Olive-Leaf-Maize-Product.jpg",
    "retail": 220,
-   "asks": {
-    "11": 247,
-    "11.5": 259
+   "sizes": {
+    "11": {
+     "ask": 247,
+     "last": 223,
+     "avg90": 223
+    },
+    "11.5": {
+     "ask": 259,
+     "last": 107,
+     "avg90": 0
+    },
+    "12": {
+     "ask": null,
+     "last": 145,
+     "avg90": 145
+    }
    },
    "low": [
     "11",
     247
    ],
-   "last": null
+   "prev": null,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "low": 247
+    }
+   ]
   },
   {
    "slug": "new-balance-993-miusa-teddy-santis-sea-salt-black",
    "name": "New Balance 993 MiUSA Teddy Santis Sea Salt Black",
+   "brand": "New Balance",
    "img": "https://images.stockx.com/images/New-Balance-993-MiUSA-Teddy-Santis-Sea-Salt-Black-Product.jpg",
    "retail": 220,
-   "asks": {
-    "11": 211,
-    "12": 310
+   "sizes": {
+    "11": {
+     "ask": 211,
+     "last": 329,
+     "avg90": 329
+    },
+    "11.5": {
+     "ask": null,
+     "last": 174,
+     "avg90": 0
+    },
+    "12": {
+     "ask": 310,
+     "last": 230,
+     "avg90": 212
+    }
    },
    "low": [
     "11",
     211
    ],
-   "last": null
+   "prev": null,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "low": 211
+    }
+   ]
   },
   {
    "slug": "new-balance-998-miusa-white-black",
    "name": "New Balance 998 MiUSA White Black",
+   "brand": "New Balance",
    "img": "https://images.stockx.com/images/New-Balance-998-MiUSA-White-Black.jpg",
    "retail": 210,
-   "asks": {
-    "11": 126,
-    "11.5": 85,
-    "12": 190
+   "sizes": {
+    "11": {
+     "ask": 126,
+     "last": 123,
+     "avg90": 0
+    },
+    "11.5": {
+     "ask": 85,
+     "last": 109,
+     "avg90": 0
+    },
+    "12": {
+     "ask": 190,
+     "last": 87,
+     "avg90": 0
+    }
    },
    "low": [
     "11.5",
     85
    ],
-   "last": null
+   "prev": null,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "low": 85
+    }
+   ]
   },
   {
    "slug": "new-balance-998-miusa-incense-sandstone",
    "name": "New Balance 998 MiUSA Incense Sandstone",
+   "brand": "New Balance",
    "img": "https://images.stockx.com/images/New-Balance-998-MiUSA-Incense-Sandstone-Product.jpg",
    "retail": 210,
-   "asks": {
-    "11": 229,
-    "12": 161
+   "sizes": {
+    "11": {
+     "ask": 229,
+     "last": 162,
+     "avg90": 162
+    },
+    "11.5": {
+     "ask": null,
+     "last": 125,
+     "avg90": 125
+    },
+    "12": {
+     "ask": 161,
+     "last": 285,
+     "avg90": 0
+    }
    },
    "low": [
     "12",
     161
    ],
-   "last": null
+   "prev": null,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "low": 161
+    }
+   ]
   },
   {
    "slug": "adidas-bw-army-white-team-victory-red",
    "name": "adidas BW Army White Team Victory Red",
+   "brand": "adidas",
    "img": "https://images.stockx.com/images/adidas-BW-Army-White-Team-Victory-Red-Product.jpg",
    "retail": 120,
-   "asks": {
-    "11": 90,
-    "11.5": 119,
-    "12": 74
+   "sizes": {
+    "11": {
+     "ask": 90,
+     "last": 80,
+     "avg90": 92
+    },
+    "11.5": {
+     "ask": 119,
+     "last": 85,
+     "avg90": 83
+    },
+    "12": {
+     "ask": 74,
+     "last": 77,
+     "avg90": 81
+    }
    },
    "low": [
     "12",
     74
    ],
-   "last": null
+   "prev": null,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "low": 74
+    }
+   ]
   },
   {
    "slug": "air-jordan-1-low-og-rookie-of-the-year",
    "name": "Jordan 1 Low OG Rookie of the Year",
+   "brand": "Jordan",
    "img": "https://images.stockx.com/images/Air-Jordan-1-Low-OG-Rookie-of-the-Year-Product.jpg",
    "retail": 140,
-   "asks": {
-    "11": 120,
-    "11.5": 99,
-    "12": 107
+   "sizes": {
+    "11": {
+     "ask": 120,
+     "last": 127,
+     "avg90": 112
+    },
+    "11.5": {
+     "ask": 99,
+     "last": 98,
+     "avg90": 111
+    },
+    "12": {
+     "ask": 107,
+     "last": 108,
+     "avg90": 107
+    }
    },
    "low": [
     "11.5",
     99
    ],
-   "last": null
+   "prev": null,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "low": 99
+    }
+   ]
   },
   {
    "slug": "air-jordan-1-low-og-obsidian-unc",
    "name": "Jordan 1 Low OG Obsidian UNC",
+   "brand": "Jordan",
    "img": "https://images.stockx.com/images/Air-Jordan-1-Low-OG-Obsidian-UNC-Product.jpg",
    "retail": 140,
-   "asks": {
-    "11": 100,
-    "11.5": 95,
-    "12": 119
+   "sizes": {
+    "11": {
+     "ask": 100,
+     "last": 96,
+     "avg90": 93
+    },
+    "11.5": {
+     "ask": 95,
+     "last": 109,
+     "avg90": 99
+    },
+    "12": {
+     "ask": 120,
+     "last": 130,
+     "avg90": 103
+    }
    },
    "low": [
     "11.5",
     95
    ],
-   "last": null
+   "prev": null,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "low": 95
+    }
+   ]
   },
   {
    "slug": "air-jordan-1-low-og-shattered-backboard",
    "name": "Jordan 1 Low Starfish",
+   "brand": "Jordan",
    "img": "https://images.stockx.com/images/Air-Air-Jordan-1-Low-OG-Shattered-Backboard-Product.jpg",
    "retail": 130,
-   "asks": {
-    "11": 119,
-    "11.5": 147,
-    "12": 156
+   "sizes": {
+    "11": {
+     "ask": 119,
+     "last": 150,
+     "avg90": 120
+    },
+    "11.5": {
+     "ask": 147,
+     "last": 140,
+     "avg90": 140
+    },
+    "12": {
+     "ask": 156,
+     "last": 135,
+     "avg90": 138
+    }
    },
    "low": [
     "11",
     119
    ],
-   "last": null
+   "prev": null,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "low": 119
+    }
+   ]
   },
   {
    "slug": "air-jordan-1-retro-low-og-chicago-2025",
    "name": "Jordan 1 Retro Low OG Chicago (2025)",
+   "brand": "Jordan",
    "img": "https://images.stockx.com/images/Air-Jordan-1-Retro-Low-OG-Chicago-2025-Product.jpg",
    "retail": 145,
-   "asks": {
-    "11": 148,
-    "11.5": 142,
-    "12": 141
+   "sizes": {
+    "11": {
+     "ask": 148,
+     "last": 157,
+     "avg90": 131
+    },
+    "11.5": {
+     "ask": 142,
+     "last": 124,
+     "avg90": 127
+    },
+    "12": {
+     "ask": 141,
+     "last": 142,
+     "avg90": 127
+    }
    },
    "low": [
     "12",
     141
    ],
-   "last": null
+   "prev": null,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "low": 141
+    }
+   ]
   },
   {
    "slug": "air-jordan-1-retro-low-og-game-royal",
    "name": "Jordan 1 Retro Low OG Game Royal",
+   "brand": "Jordan",
    "img": "https://images.stockx.com/images/Air-Jordan-1-Retro-Low-OG-Game-Royal-Product.jpg",
    "retail": 140,
-   "asks": {
-    "11": 115,
-    "11.5": 148,
-    "12": 162
+   "sizes": {
+    "11": {
+     "ask": 115,
+     "last": 122,
+     "avg90": 121
+    },
+    "11.5": {
+     "ask": 148,
+     "last": 148,
+     "avg90": 133
+    },
+    "12": {
+     "ask": 162,
+     "last": 159,
+     "avg90": 133
+    }
    },
    "low": [
     "11",
     115
    ],
-   "last": null
+   "prev": null,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "low": 115
+    }
+   ]
   },
   {
    "slug": "adidas-bw-army-lux-white-gum",
    "name": "adidas BW Army Lux White Gum",
+   "brand": "adidas",
    "img": "https://images.stockx.com/images/adidas-BW-Army-Lux-White-Gum-Product.jpg",
    "retail": 120,
-   "asks": {
-    "11": 77,
-    "11.5": 91,
-    "12": 89
+   "sizes": {
+    "11": {
+     "ask": 77,
+     "last": 78,
+     "avg90": 91
+    },
+    "11.5": {
+     "ask": 91,
+     "last": 91,
+     "avg90": 106
+    },
+    "12": {
+     "ask": 89,
+     "last": 95,
+     "avg90": 85
+    }
    },
    "low": [
     "11",
     77
    ],
-   "last": null
+   "prev": null,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "low": 77
+    }
+   ]
   },
   {
    "slug": "new-balance-998-miusa-concepts-c-note-10th-anniversary-2023",
    "name": "New Balance 998 MiUSA Concepts C-Note 10th Anniversary (2023)",
+   "brand": "New Balance",
    "img": "https://images.stockx.com/images/New-Balance-998-MiUSA-Concepts-C-Note-10th-Anniversary-2023-Product.jpg",
    "retail": 220,
-   "asks": {
-    "11": 241,
-    "11.5": 190,
-    "12": 172
+   "sizes": {
+    "11": {
+     "ask": 241,
+     "last": 242,
+     "avg90": 220
+    },
+    "11.5": {
+     "ask": 190,
+     "last": 190,
+     "avg90": 150
+    },
+    "12": {
+     "ask": 172,
+     "last": 125,
+     "avg90": 169
+    }
    },
    "low": [
     "12",
     172
    ],
-   "last": null
+   "prev": null,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "low": 172
+    }
+   ]
   },
   {
    "slug": "air-jordan-1-low-sail-college-grey-rattan",
    "name": "Jordan 1 Low Sail College Grey Rattan",
+   "brand": "Jordan",
    "img": "https://images.stockx.com/images/Air-Jordan-1-Low-Sail-College-Grey-Rattan-Product.jpg",
    "retail": 120,
-   "asks": {
-    "11": 153,
-    "11.5": 183,
-    "12": 109
+   "sizes": {
+    "11": {
+     "ask": 153,
+     "last": 135,
+     "avg90": 125
+    },
+    "11.5": {
+     "ask": 183,
+     "last": 200,
+     "avg90": 183
+    },
+    "12": {
+     "ask": 109,
+     "last": 109,
+     "avg90": 115
+    }
    },
    "low": [
     "12",
     109
    ],
-   "last": null
+   "prev": null,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "low": 109
+    }
+   ]
   },
   {
    "slug": "air-jordan-11-retro-concord-2018",
    "name": "Jordan 11 Retro Concord (2018)",
+   "brand": "Jordan",
    "img": "https://images.stockx.com/images/Air-Jordan-11-Retro-Concord-2018-Product.jpg",
    "retail": 220,
-   "asks": {
-    "11": 370,
-    "11.5": 449,
-    "12": 549
+   "sizes": {
+    "11": {
+     "ask": 370,
+     "last": 380,
+     "avg90": 366
+    },
+    "11.5": {
+     "ask": 449,
+     "last": 525,
+     "avg90": 410
+    },
+    "12": {
+     "ask": 549,
+     "last": 535,
+     "avg90": 418
+    }
    },
    "low": [
     "11",
     370
    ],
-   "last": null
+   "prev": null,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "low": 370
+    }
+   ]
   },
   {
    "slug": "air-jordan-11-retro-low-bred-2025",
    "name": "Jordan 11 Retro Low Bred (2025)",
+   "brand": "Jordan",
    "img": "https://images.stockx.com/images/Air-Jordan-11-Retro-Low-Bred-2025-Product.jpg",
    "retail": 190,
-   "asks": {
-    "11": 196,
-    "11.5": 204,
-    "12": 189
+   "sizes": {
+    "11": {
+     "ask": 196,
+     "last": 195,
+     "avg90": 185
+    },
+    "11.5": {
+     "ask": 204,
+     "last": 200,
+     "avg90": 192
+    },
+    "12": {
+     "ask": 189,
+     "last": 195,
+     "avg90": 185
+    }
    },
    "low": [
     "12",
     189
    ],
-   "last": null
+   "prev": null,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "low": 189
+    }
+   ]
   },
   {
    "slug": "air-jordan-1-retro-low-og-mocha",
    "name": "Jordan 1 Retro Low OG Mocha",
+   "brand": "Jordan",
    "img": "https://images.stockx.com/images/Air-Jordan-1-Retro-Low-OG-Mocha-Product.jpg",
    "retail": 140,
-   "asks": {
-    "11": 230,
-    "11.5": 242,
-    "12": 231
+   "sizes": {
+    "11": {
+     "ask": 230,
+     "last": 265,
+     "avg90": 199
+    },
+    "11.5": {
+     "ask": 242,
+     "last": 245,
+     "avg90": 211
+    },
+    "12": {
+     "ask": 231,
+     "last": 246,
+     "avg90": 202
+    }
    },
    "low": [
     "11",
     230
    ],
-   "last": null
+   "prev": null,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "low": 230
+    }
+   ]
   },
   {
    "slug": "nike-sb-dunk-low-city-of-cinema",
    "name": "Nike SB Dunk Low City of Cinema",
+   "brand": "Nike",
    "img": "https://images.stockx.com/images/Nike-SB-Dunk-Low-City-of-Cinema-Product.jpg",
    "retail": 125,
-   "asks": {
-    "11": 125,
-    "11.5": 117,
-    "12": 97
+   "sizes": {
+    "11": {
+     "ask": 125,
+     "last": 106,
+     "avg90": 103
+    },
+    "11.5": {
+     "ask": 117,
+     "last": 101,
+     "avg90": 93
+    },
+    "12": {
+     "ask": 97,
+     "last": 70,
+     "avg90": 90
+    }
    },
    "low": [
     "12",
     97
    ],
-   "last": null
+   "prev": null,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "low": 97
+    }
+   ]
   },
   {
    "slug": "nike-sb-dunk-low-huf-san-francisco",
    "name": "Nike SB Dunk Low HUF San Francisco",
+   "brand": "Nike",
    "img": "https://images.stockx.com/images/Nike-SB-Dunk-Low-HUF-San-Francisco-Product.jpg",
    "retail": 130,
-   "asks": {
-    "11": 140,
-    "11.5": 170,
-    "12": 133
+   "sizes": {
+    "11": {
+     "ask": 140,
+     "last": 135,
+     "avg90": 153
+    },
+    "11.5": {
+     "ask": 170,
+     "last": 125,
+     "avg90": 131
+    },
+    "12": {
+     "ask": 133,
+     "last": 132,
+     "avg90": 132
+    }
    },
    "low": [
     "12",
     133
    ],
-   "last": null
+   "prev": null,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "low": 133
+    }
+   ]
   },
   {
    "slug": "nike-air-max-90-rare-air-pale-ivory-thunder-blue",
    "name": "Nike Air Max 90 Rare Air Pale Ivory Thunder Blue",
+   "brand": "Nike",
    "img": "https://images.stockx.com/images/Nike-Air-Max-90-Rare-Air-Pale-Ivory-Thunder-Blue-Product.jpg",
    "retail": 140,
-   "asks": {
-    "11": 192,
-    "11.5": 779,
-    "12": 242
+   "sizes": {
+    "11": {
+     "ask": 192,
+     "last": 190,
+     "avg90": 182
+    },
+    "11.5": {
+     "ask": 779,
+     "last": 175,
+     "avg90": 175
+    },
+    "12": {
+     "ask": 242,
+     "last": 165,
+     "avg90": 165
+    }
    },
    "low": [
     "11",
     192
    ],
-   "last": null
+   "prev": null,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "low": 192
+    }
+   ]
   },
   {
    "slug": "air-jordan-1-retro-high-og-chicago-reimagined-lost-and-found",
    "name": "Jordan 1 Retro High OG Chicago Lost and Found",
+   "brand": "Jordan",
    "img": "https://images.stockx.com/images/Air-Jordan-1-Retro-High-OG-Chicago-Reimagined-Product.jpg",
    "retail": 180,
-   "asks": {
-    "11": 305,
-    "11.5": 300,
-    "12": 280
+   "sizes": {
+    "11": {
+     "ask": 305,
+     "last": 300,
+     "avg90": 268
+    },
+    "11.5": {
+     "ask": 300,
+     "last": 325,
+     "avg90": 288
+    },
+    "12": {
+     "ask": 280,
+     "last": 284,
+     "avg90": 262
+    }
    },
    "low": [
     "12",
     280
    ],
-   "last": null
+   "prev": null,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "low": 280
+    }
+   ]
   },
   {
    "slug": "adidas-yeezy-boost-350-v2-white-core-black-red",
    "name": "adidas Yeezy Boost 350 V2 Zebra",
+   "brand": "adidas",
    "img": "https://images.stockx.com/images/adidas-Yeezy-Boost-350-V2-Zebra-Product.jpg",
    "retail": 220,
-   "asks": {
-    "11": 304,
-    "11.5": 328,
-    "12": 300
+   "sizes": {
+    "11": {
+     "ask": 304,
+     "last": 305,
+     "avg90": 272
+    },
+    "11.5": {
+     "ask": 328,
+     "last": 329,
+     "avg90": 297
+    },
+    "12": {
+     "ask": 300,
+     "last": 300,
+     "avg90": 285
+    }
    },
    "low": [
     "12",
     300
    ],
-   "last": null
+   "prev": null,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "low": 300
+    }
+   ]
   },
   {
    "slug": "air-jordan-11-retro-legend-blue-2024",
    "name": "Jordan 11 Retro Legend Blue (2024)",
+   "brand": "Jordan",
    "img": "https://images.stockx.com/images/Air-Jordan-11-Retro-Legend-Blue-2024-Product.jpg",
    "retail": 230,
-   "asks": {
-    "11": 256,
-    "11.5": 255,
-    "12": 265
+   "sizes": {
+    "11": {
+     "ask": 256,
+     "last": 260,
+     "avg90": 231
+    },
+    "11.5": {
+     "ask": 255,
+     "last": 263,
+     "avg90": 232
+    },
+    "12": {
+     "ask": 265,
+     "last": 296,
+     "avg90": 243
+    }
    },
    "low": [
     "11.5",
     255
    ],
-   "last": null
+   "prev": null,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "low": 255
+    }
+   ]
   },
   {
    "slug": "air-jordan-1-retro-low-og-year-of-the-snake-2025",
    "name": "Jordan 1 Retro Low OG Year of the Snake (2025)",
+   "brand": "Jordan",
    "img": "https://images.stockx.com/images/Air-Jordan-1-Retro-Low-OG-Year-of-the-Snake-2025-Product.jpg",
    "retail": 160,
-   "asks": {
-    "11": 150,
-    "11.5": 177,
-    "12": 166
+   "sizes": {
+    "11": {
+     "ask": 150,
+     "last": 160,
+     "avg90": 153
+    },
+    "11.5": {
+     "ask": 177,
+     "last": 177,
+     "avg90": 191
+    },
+    "12": {
+     "ask": 167,
+     "last": 168,
+     "avg90": 168
+    }
    },
    "low": [
     "11",
     150
    ],
-   "last": null
+   "prev": null,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "low": 150
+    }
+   ]
   },
   {
    "slug": "nike-dunk-low-se-jackpot",
    "name": "Nike Dunk Low SE Lottery Pack Grey Fog",
+   "brand": "Nike",
    "img": "https://images.stockx.com/images/Nike-Dunk-Low-SE-Jackpot-Product.jpg",
    "retail": 120,
-   "asks": {
-    "11": 199,
-    "11.5": 239,
-    "12": 207
+   "sizes": {
+    "11": {
+     "ask": 199,
+     "last": 200,
+     "avg90": 198
+    },
+    "11.5": {
+     "ask": 239,
+     "last": 209,
+     "avg90": 197
+    },
+    "12": {
+     "ask": 207,
+     "last": 220,
+     "avg90": 220
+    }
    },
    "low": [
     "11",
     199
    ],
-   "last": null
+   "prev": null,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "low": 199
+    }
+   ]
   },
   {
    "slug": "air-jordan-1-retro-low-og-year-of-the-dragon-2024",
    "name": "Jordan 1 Retro Low OG Year of the Dragon (2024)",
+   "brand": "Jordan",
    "img": "https://images.stockx.com/images/Air-Jordan-1-Retro-Low-OG-Year-of-the-Dragon-2024-Product.jpg",
    "retail": 160,
-   "asks": {
-    "11": 173,
-    "11.5": 159,
-    "12": 179
+   "sizes": {
+    "11": {
+     "ask": 173,
+     "last": 150,
+     "avg90": 131
+    },
+    "11.5": {
+     "ask": 159,
+     "last": 165,
+     "avg90": 155
+    },
+    "12": {
+     "ask": 179,
+     "last": 105,
+     "avg90": 130
+    }
    },
    "low": [
     "11.5",
     159
    ],
-   "last": null
+   "prev": null,
+   "history": [
+    {
+     "date": "2026-12-11",
+     "low": 159
+    }
+   ]
   }
  ]
 }
