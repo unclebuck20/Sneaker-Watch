@@ -75,7 +75,7 @@ select,.max{font-size:16px;height:34px;padding:0 8px;border:1px solid var(--line
       <input class="max" id="max" type="number" inputmode="numeric" placeholder="Max $" aria-label="Max price">
       <select id="sort" aria-label="Sort by">
         <option value="deal">Best deal</option><option value="low">Price: low to high</option>
-        <option value="high">Price: high to low</option><option value="drop">Biggest price drop</option><option value="brand">Brand</option>
+        <option value="pct">% off retail</option><option value="under">$ under recent sales</option><option value="drop">Dropped most this week</option><option value="high">Price: high to low</option><option value="brand">Brand</option>
       </select>
     </div>
   </div>
@@ -134,7 +134,7 @@ function render(){
   document.getElementById('sizesF').innerHTML=DATA.sizes.map(z=>`<button data-z="${z}" aria-pressed="${S.sizes.includes(z)}">${z}</button>`).join('');
   document.getElementById('sort').value=S.sort;
   let list=R.filter(cur[2]);if(S.max)list=list.filter(r=>r.p!=null&&r.p<=+S.max);
-  const by={deal:(a,b)=>(a.p==null)-(b.p==null)||a.score-b.score,low:(a,b)=>(a.p??1e9)-(b.p??1e9),high:(a,b)=>(b.p??-1)-(a.p??-1),drop:(a,b)=>b.drop-a.drop||a.score-b.score,brand:(a,b)=>String(a.brand).localeCompare(b.brand)||a.name.localeCompare(b.name)};
+  const by={deal:(a,b)=>(a.p==null)-(b.p==null)||a.score-b.score,low:(a,b)=>(a.p??1e9)-(b.p??1e9),high:(a,b)=>(b.p??-1)-(a.p??-1),pct:(a,b)=>(a.vsRet??9)-(b.vsRet??9),under:(a,b)=>((b.ref&&b.p)?b.ref-b.p:-1e9)-((a.ref&&a.p)?a.ref-a.p:-1e9),drop:(a,b)=>b.drop-a.drop||a.score-b.score,brand:(a,b)=>String(a.brand).localeCompare(b.brand)||a.name.localeCompare(b.name)};
   list.sort(by[S.sort]);
   document.getElementById('ttl').innerHTML=`${esc(cur[1])}<span class="n">${list.length}</span>`;
   document.getElementById('grid').innerHTML=list.length?list.map(tile).join(''):`<p class="empty">${S.view.startsWith('l:')?'This list is empty. Tap + on any shoe to add it.':S.view==='owned'?'Tap + on a shoe and tick “In my collection”.':S.view==='drops'?'No price drops yet. They show up after next Sunday’s update.':'Nothing matches right now.'}</p>`;
