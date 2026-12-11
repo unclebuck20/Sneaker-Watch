@@ -1,63 +1,58 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sneaker Watch</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#f6f6f4,#101113);--card:light-dark(#fff,#1a1c1f);--ink:light-dark(#121316,#eeeff1);--mute:light-dark(#6b7078,#9aa0a8);--rule:light-dark(#e4e4e0,#2a2d31);--deal:light-dark(#0b7a3e,#41d184);--dealbg:light-dark(#e7f6ed,#13281c);--up:light-dark(#b8322a,#ff7b70)}
+/* Retail wishlist look: monochrome, product-first, one sale colour. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f0f10);--tile:light-dark(#f3f3f1,#1b1b1d);--ink:light-dark(#111,#f2f2f2);--mute:light-dark(#757575,#9b9b9f);--rule:light-dark(#e5e5e5,#2a2a2d);--sale:light-dark(#c8102e,#ff5a6e)}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Inter,system-ui,sans-serif}
-main{max-width:1180px;margin:auto;padding:clamp(18px,4vw,40px) clamp(12px,3vw,28px) 60px}
-h1{font-size:clamp(30px,5vw,44px);line-height:1;margin:0;letter-spacing:-.02em;font-weight:800}
-.sub{color:var(--mute);margin:8px 0 22px;font-size:14px}
-h2{font-size:13px;font-weight:600;color:var(--mute);margin:28px 0 10px}
-a{color:inherit}
-/* hero */
-.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
-.hcard{background:var(--card);border:1.5px solid var(--deal);border-radius:16px;padding:16px;display:grid;gap:8px}
-.hcard img{width:100%;aspect-ratio:16/9;object-fit:contain;background:#fff;border-radius:10px}
-.hcard .price{font-size:34px;font-weight:800;line-height:1}
-/* controls */
-.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-top:28px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:2}
-.seg{display:flex;background:var(--card);border:1px solid var(--rule);border-radius:999px;padding:3px}
-.seg button{border:0;background:none;color:var(--ink);font:inherit;font-weight:600;padding:8px 14px;border-radius:999px;cursor:pointer;min-height:40px}
-.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-select{font:inherit;font-size:16px;padding:8px 12px;border-radius:10px;border:1px solid var(--rule);background:var(--card);color:var(--ink);min-height:44px}
-/* grid */
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:12px;margin-top:8px}
-.card{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:14px;display:grid;grid-template-columns:120px 1fr;gap:14px}
-.card.deal{border-color:var(--deal)}
-.card img,.noimg{width:120px;height:86px;object-fit:contain;background:#fff;border-radius:8px}
-h3{margin:0;font-size:14px;font-weight:600;line-height:1.3}
-.brand{font-size:12px;color:var(--mute)}
-.price{font-size:24px;font-weight:800;margin-top:4px}
-.sig{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:12.5px;margin:2px 0 8px}
-.good{color:var(--deal);font-weight:600}.bad{color:var(--up)}.mute{color:var(--mute)}
-.chips{display:flex;gap:6px;flex-wrap:wrap}
-.chip{display:inline-flex;flex-direction:column;align-items:center;min-width:64px;padding:6px 8px;border:1px solid var(--rule);border-radius:10px;text-decoration:none;font-size:12px;line-height:1.2}
-.chip b{font-size:14px}.chip.best{border-color:var(--deal);background:var(--dealbg)}.chip.none{opacity:.45;pointer-events:none}
-.foot{display:flex;justify-content:space-between;align-items:center;margin-top:10px;gap:8px}
-.got{border:1px solid var(--rule);background:none;color:var(--ink);font:inherit;font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;cursor:pointer;min-height:36px}
-.got[aria-pressed=true]{background:var(--deal);border-color:var(--deal);color:#fff}
-svg.spark{width:90px;height:26px;overflow:visible}
-.empty{color:var(--mute);padding:30px 0;text-align:center}
-@media (max-width:600px){.hero{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.hcard{flex:0 0 82%;scroll-snap-align:start}.hcard img{aspect-ratio:2/1}}
-@media (max-width:420px){.card{grid-template-columns:92px 1fr}.card img,.noimg{width:92px;height:70px}.chip{min-width:56px}}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:1320px;margin:auto;padding:clamp(20px,4vw,44px) clamp(14px,3vw,32px) 64px}
+a{color:inherit;text-decoration:none}
+header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 20px;border-bottom:1px solid var(--rule);padding-bottom:16px}
+h1{font-size:clamp(24px,3.4vw,32px);font-weight:600;letter-spacing:-.02em;margin:0}
+.meta{color:var(--mute);font-size:13px}
+.bar{position:sticky;top:0;z-index:3;background:var(--bg);display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:14px 0}
+.tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.tabs button{flex:none;border:1px solid var(--rule);background:none;color:var(--ink);font:inherit;font-weight:500;padding:0 14px;height:38px;border-radius:999px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.tabs .n{color:var(--mute);margin-left:5px}.tabs button[aria-pressed=true] .n{color:inherit;opacity:.65}
+select{font:inherit;font-size:16px;height:38px;padding:0 10px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:28px 18px}
+@media (max-width:560px){.grid{grid-template-columns:1fr 1fr;gap:22px 10px}}
+.tile{display:flex;flex-direction:column;gap:5px}
+.picw{position:relative}
+.pic{display:block;position:relative;background:var(--tile);border-radius:4px;aspect-ratio:4/3;overflow:hidden}
+.pic img{position:absolute;inset:8%;width:84%;height:84%;object-fit:contain;mix-blend-mode:multiply}
+@media (prefers-color-scheme:dark){.pic img{mix-blend-mode:normal}}
+.badge{position:absolute;left:8px;top:8px;background:var(--bg);color:var(--ink);font-size:11px;font-weight:600;padding:3px 7px;border-radius:3px}
+.badge.sale{background:var(--sale);color:#fff}
+.own{position:absolute;right:6px;top:6px;width:36px;height:36px;border-radius:50%;border:0;background:var(--bg);color:var(--ink);cursor:pointer;display:grid;place-items:center;font-size:16px;line-height:1;box-shadow:0 1px 3px rgb(0 0 0/.14)}
+.own[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.brand{color:var(--mute);font-size:12px;margin-top:5px}
+.name{font-weight:500;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.6em}
+.price{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;font-size:15px;font-weight:600}
+.price .sale{color:var(--sale)}.price s{color:var(--mute);font-weight:400;font-size:13px}.price .off{color:var(--sale);font-size:12px}
+.price .ret{color:var(--mute);font-weight:400;font-size:12px}
+.note{font-size:12px;color:var(--mute);min-height:1.45em}.note b{color:var(--ink);font-weight:600}.note .dn{color:var(--sale);font-weight:600}
+.sizes{display:flex;gap:4px;margin-top:3px}
+.sz{flex:1;text-align:center;border:1px solid var(--rule);border-radius:4px;padding:5px 2px;font-size:11.5px;line-height:1.25;color:var(--mute)}
+.sz b{display:block;color:var(--ink);font-size:12.5px;font-weight:600}
+.sz.best{border-color:var(--ink)}.sz.none{opacity:.4}
+a.sz:hover{border-color:var(--ink)}
+.empty{grid-column:1/-1;color:var(--mute);text-align:center;padding:60px 0}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body><main>
-<h1>Sneaker Watch</h1>
-<p class="sub" id="sub"></p>
-<section id="heroWrap"><h2>Best deals this week</h2><div class="hero" id="hero"></div></section>
+<header><h1>Sneaker Watch</h1><span class="meta" id="meta"></span></header>
 <div class="bar">
-  <div class="seg" role="group" aria-label="View">
-    <button data-v="deals" aria-pressed="false">Deals</button>
-    <button data-v="all" aria-pressed="true">All</button>
-    <button data-v="owned" aria-pressed="false">Collection</button>
-  </div>
-  <select id="sort" aria-label="Sort">
-    <option value="deal">Best deal first</option>
-    <option value="price">Lowest price</option>
+  <div class="tabs" role="group" aria-label="Show" id="tabs"></div>
+  <select id="sort" aria-label="Sort by">
+    <option value="deal">Best deal</option>
+    <option value="low">Price: low to high</option>
+    <option value="high">Price: high to low</option>
+    <option value="drop">Biggest price drop</option>
     <option value="brand">Brand</option>
-    <option value="drop">Biggest drop this week</option>
   </select>
 </div>
 <div class="grid" id="grid"></div>
@@ -70,47 +65,46 @@ let owned=new Set();try{owned=new Set(JSON.parse(localStorage.getItem('sw-owned'
 const save=()=>{try{localStorage.setItem('sw-owned',JSON.stringify([...owned]))}catch(e){}};
 let view='all',sort='deal';
 const R=DATA.rows.map(r=>{
-  const z=r.low?r.low[0]:null,p=r.low?r.low[1]:null,s=z?r.sizes[z]:{};
+  const z=r.low?r.low[0]:null,p=r.low?r.low[1]:null,s=(z&&r.sizes[z])||{};
   const ref=s.avg90||s.last||null;
   const vsRet=p&&r.retail?(p-r.retail)/r.retail:null, vsMkt=p&&ref?(p-ref)/ref:null;
-  const score=Math.min(vsRet??1,vsMkt??1);
-  const deal=(vsRet!=null&&vsRet<=0)||(vsMkt!=null&&vsMkt<=-0.1);
-  const drop=p&&r.prev?p-r.prev:null;
-  return {...r,z,p,ref,refLabel:s.avg90?'90-day avg':'last sale',vsRet,vsMkt,score,deal,drop};
+  const below=vsRet!=null&&vsRet<=0, underMkt=vsMkt!=null&&vsMkt<=-0.1;
+  const drop=p&&r.prev&&p<r.prev?r.prev-p:0;
+  return {...r,z,p,ref,vsRet,vsMkt,below,underMkt,deal:below||underMkt,drop,asks:s.asks,score:Math.min(vsRet??1,vsMkt??1)};
 });
-const spark=h=>{if(!h||h.length<2)return'';const v=h.map(x=>x.low),mn=Math.min(...v),mx=Math.max(...v),W=90,H=26;
-  const pts=v.map((y,i)=>`${(i/(v.length-1)*W).toFixed(1)},${(mx===mn?H/2:H-(y-mn)/(mx-mn)*H).toFixed(1)}`).join(' ');
-  return `<svg class="spark" viewBox="0 0 ${W} ${H}" aria-label="Price trend"><polyline points="${pts}" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>`};
-const signals=r=>{const out=[];
-  if(r.vsRet!=null)out.push(r.vsRet<=0?`<span class="good">${Math.round(-r.vsRet*100)}% under retail</span>`:`<span class="mute">${Math.round(r.vsRet*100)}% over retail</span>`);
-  if(r.vsMkt!=null&&Math.abs(r.p-r.ref)>=5)out.push(r.p<r.ref?`<span class="good">$${Math.round(r.ref-r.p)} under ${r.refLabel}</span>`:`<span class="mute">$${Math.round(r.p-r.ref)} over ${r.refLabel}</span>`);
-  if(r.drop)out.push(r.drop<0?`<span class="good">▼ $${-r.drop} this week</span>`:`<span class="bad">▲ $${r.drop} this week</span>`);
-  return out.join('')};
-const chips=r=>DATA.sizes.map(z=>{const a=r.sizes[z]?.ask;return a?`<a class="chip${z===r.z?' best':''}" href="https://stockx.com/${esc(r.slug)}?size=${z}" target="_blank" rel="noopener"><span>${z}</span><b>${$(a)}</b></a>`:`<span class="chip none"><span>${z}</span><b>—</b></span>`}).join('');
-const img=(r,cls='')=>r.img?`<img src="${esc(r.img)}?w=400&fm=webp" alt="" loading="lazy">`:'<div class="noimg"></div>';
-const card=r=>`<article class="card${r.deal?' deal':''}"><div>${img(r)}</div><div>
-  <div class="brand">${esc(r.brand)}</div><h3>${esc(r.name)}</h3>
-  <div class="price">${$(r.p)}${r.z?` <span class="mute" style="font-size:13px;font-weight:600">size ${r.z}</span>`:''}</div>
-  <div class="sig">${r.p?signals(r):'<span class="mute">No asks in your sizes</span>'} <span class="mute">Retail ${$(r.retail)}</span></div>
-  <div class="chips">${chips(r)}</div>
-  <div class="foot"><span class="mute">${spark(r.history)}</span><button class="got" data-s="${esc(r.slug)}" aria-pressed="${owned.has(r.slug)}">${owned.has(r.slug)?'✓ In collection':'Got it'}</button></div>
-</div></article>`;
-function render(){
-  const deals=R.filter(r=>r.deal&&!owned.has(r.slug)).sort((a,b)=>a.score-b.score);
-  document.getElementById('sub').textContent=`Lowest StockX asks in sizes ${DATA.sizes.join(' / ')} · ${deals.length} deals · ${owned.size} in collection · updated ${DATA.updated}`;
-  document.getElementById('heroWrap').hidden=!deals.length;
-  document.getElementById('hero').innerHTML=deals.slice(0,3).map(r=>`<article class="hcard">${img(r)}<div class="brand">${esc(r.brand)}</div><h3>${esc(r.name)}</h3>
-    <div><span class="price">${$(r.p)}</span> <span class="mute">size ${r.z} · retail ${$(r.retail)}</span></div><div class="sig">${signals(r)}</div>
-    <a class="chip best" style="flex-direction:row;justify-content:center;gap:6px;padding:10px" href="https://stockx.com/${esc(r.slug)}?size=${r.z}" target="_blank" rel="noopener"><b>View on StockX</b></a></article>`).join('');
-  let list=R.filter(r=>view==='owned'?owned.has(r.slug):!owned.has(r.slug)&&(view==='all'||r.deal));
-  const by={deal:(a,b)=>(a.p==null)-(b.p==null)||a.score-b.score,price:(a,b)=>(a.p??1e9)-(b.p??1e9),
-    brand:(a,b)=>String(a.brand).localeCompare(b.brand)||a.name.localeCompare(b.name),drop:(a,b)=>(a.drop??0)-(b.drop??0)};
-  list.sort(by[sort]);
-  document.getElementById('grid').innerHTML=list.length?list.map(card).join(''):`<p class="empty">${view==='owned'?'Tap “Got it” on a shoe to add it to your collection.':'Nothing here this week.'}</p>`;
+const tabs=[['all','All',r=>!owned.has(r.slug)],['deals','Deals',r=>r.deal&&!owned.has(r.slug)],['drops','Price drops',r=>r.drop>0&&!owned.has(r.slug)],['owned','Collection',r=>owned.has(r.slug)]];
+const badge=r=>r.below?'<span class="badge sale">Below retail</span>':r.drop?'<span class="badge sale">Price drop</span>':r.underMkt?'<span class="badge">Under market</span>':(r.asks!=null&&r.asks<=2)?'<span class="badge">Low stock</span>':'';
+function note(r){
+  if(!r.p)return '<div class="note">No pairs listed in your sizes</div>';
+  const bits=[];
+  if(r.drop)bits.push(`<span class="dn">↓ $${r.drop} since last week</span>`);
+  if(r.ref&&Math.abs(r.p-r.ref)>=5)bits.push(r.p<r.ref?`<b>$${Math.round(r.ref-r.p)} under</b> recent sales`:`$${Math.round(r.p-r.ref)} over recent sales`);
+  if(r.asks!=null&&r.asks<=2)bits.push(`Only ${r.asks} left in ${r.z}`);
+  return `<div class="note">${bits.join(' · ')}</div>`;
 }
-document.querySelector('.seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;view=b.dataset.v;
-  document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b));render()});
+const price=r=>!r.p?`<div class="price">—<span class="ret">Retail ${$(r.retail)}</span></div>`
+  :r.below?`<div class="price"><span class="sale">${$(r.p)}</span><s>${$(r.retail)}</s><span class="off">${Math.round(-r.vsRet*100)}% off</span></div>`
+  :`<div class="price">${$(r.p)}<span class="ret">Retail ${$(r.retail)}</span></div>`;
+const url=(r,z)=>`https://stockx.com/${encodeURIComponent(r.slug)}${z?'?size='+z:''}`;
+const sizes=r=>`<div class="sizes">${DATA.sizes.map(z=>{const a=r.sizes[z]?.ask;
+  return a?`<a class="sz${z===r.z?' best':''}" href="${url(r,z)}" target="_blank" rel="noopener" aria-label="Size ${z}, ${$(a)}">${z}<b>${$(a)}</b></a>`:`<span class="sz none">${z}<b>—</b></span>`}).join('')}</div>`;
+const tile=r=>{const o=owned.has(r.slug);return `<article class="tile">
+  <div class="picw"><a class="pic" href="${url(r,r.z)}" target="_blank" rel="noopener">${r.img?`<img src="${esc(r.img)}?w=500&fm=webp" alt="${esc(r.name)}" loading="lazy" onerror="this.remove()">`:''}${badge(r)}</a>
+  <button class="own" data-s="${esc(r.slug)}" aria-pressed="${o}" aria-label="${o?'Remove from collection':'Add to collection'}" title="${o?'In your collection':'Got it — add to collection'}">${o?'✓':'+'}</button></div>
+  <div class="brand">${esc(r.brand)}</div><div class="name">${esc(r.name)}</div>
+  ${price(r)}${note(r)}${sizes(r)}</article>`};
+function render(){
+  const counts=Object.fromEntries(tabs.map(([k,,f])=>[k,R.filter(f).length]));
+  document.getElementById('tabs').innerHTML=tabs.map(([k,l])=>`<button data-v="${k}" aria-pressed="${k===view}">${l}<span class="n">${counts[k]}</span></button>`).join('');
+  document.getElementById('meta').textContent=`StockX · sizes ${DATA.sizes.join(', ')} · updated ${new Date(DATA.updated+'T12:00').toLocaleDateString(undefined,{month:'short',day:'numeric'})}`;
+  const list=R.filter(tabs.find(t=>t[0]===view)[2]);
+  const by={deal:(a,b)=>(a.p==null)-(b.p==null)||a.score-b.score,low:(a,b)=>(a.p??1e9)-(b.p??1e9),high:(a,b)=>(b.p??-1)-(a.p??-1),
+    drop:(a,b)=>b.drop-a.drop||a.score-b.score,brand:(a,b)=>String(a.brand).localeCompare(b.brand)||a.name.localeCompare(b.name)};
+  list.sort(by[sort]);
+  document.getElementById('grid').innerHTML=list.length?list.map(tile).join(''):`<p class="empty">${view==='owned'?'Tap + on a shoe to add it to your collection.':view==='drops'?'No price drops yet. They show up after next Sunday’s update.':'Nothing here this week.'}</p>`;
+}
+document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){view=b.dataset.v;render()}});
 document.getElementById('sort').addEventListener('change',e=>{sort=e.target.value;render()});
-document.addEventListener('click',e=>{const b=e.target.closest('.got');if(!b)return;const s=b.dataset.s;owned.has(s)?owned.delete(s):owned.add(s);save();render()});
+document.addEventListener('click',e=>{const b=e.target.closest('.own');if(!b)return;const s=b.dataset.s;owned.has(s)?owned.delete(s):owned.add(s);save();render()});
 render();
 }</script></body></html>

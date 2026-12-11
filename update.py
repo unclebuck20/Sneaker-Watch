@@ -43,7 +43,7 @@ for s in cfg["slugs"]:
     for v in i.get("sizes") or []:
         z = str(v.get("size"))
         if z in SIZES:
-            sizes[z] = {"ask": v.get("lowestAsk"), "last": v.get("lastSale"), "avg90": v.get("averagePrice90Days")}
+            sizes[z] = {"ask": v.get("lowestAsk"), "last": v.get("lastSale"), "avg90": v.get("averagePrice90Days"), "asks": v.get("numberOfAsks")}
     asks = {z: d["ask"] for z, d in sizes.items() if d["ask"]}
     low = min(asks.items(), key=lambda kv: kv[1]) if asks else None
     h = [x for x in history.get(s, []) if x["date"] != today]
