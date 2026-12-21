@@ -17,7 +17,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: python update.py
-        env: { APIFY_TOKEN: "${{ secrets.APIFY_TOKEN }}" }
+        env: { APIFY_TOKEN: "${{ secrets.APIFY_TOKEN }}", TZ: "America/Los_Angeles" }
       - name: Save price history
         run: |
           git config user.name "sneaker-watch bot"
